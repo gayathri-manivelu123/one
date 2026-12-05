@@ -37,7 +37,7 @@
     <repositories>
              <repository>
                     <id>flm-feed</id>
-                    <url>https://pkgs.dev.azure.com/afsanabegummd00/MyFirstProject/_packaging/flm-feed/maven/v1</url>
+                    <url>http://34.200.254.231:8081/#preview/admin/repository/repositories/myrepo</url>
                     <releases>
                       <enabled>true</enabled>
                       </releases>
